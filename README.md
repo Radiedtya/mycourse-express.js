@@ -34,8 +34,26 @@ express-fullstack/
 │   ├── src
 │   │   ├── assets
 │   │   │   └── react.svg
+│   │   ├── components
+│   │   │   └── SidebarMenu.jsx
+│   │   ├── context
+│   │   │   ├── AuthContext.js
+│   │   │   └── AuthProvider.jsx
+│   │   ├── routes
+│   │   │   └── index.jsx
 │   │   ├── services
 │   │   │   └── api.js
+│   │   ├── views
+│   │   │   ├── admin
+│   │   │   │   ├── users
+│   │   │   │   │   ├── create.jsx
+│   │   │   │   │   ├── edit.jsx
+│   │   │   │   │   └── index.jsx
+│   │   │   │   └── index.jsx
+│   │   │   ├── auth
+│   │   │   │   ├── login.jsx
+│   │   │   │   └── register.jsx
+│   │   │   └── index.jsx
 │   │   ├── App.css
 │   │   ├── App.jsx
 │   │   ├── index.css

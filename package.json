@@ -1,0 +1,15 @@
+{
+  "name": "backend-express",
+  "version": "1.0.0",
+  "description": "learn express x react",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
